@@ -626,7 +626,7 @@
   line-height: 1.85;
 }
 
-.internal-page .content-copy {
+.internal-page .content-copy:where(:not(#essencia > *)) {
   max-width: 980px;
   margin: auto;
 }
@@ -1018,3 +1018,8 @@
   font-weight: 400;
   margin-bottom: 4px;
 }
+
+.nex-values { padding-left: 1.6em; margin-top: 20px; color: var(--muted); font-size: 1rem; line-height: 1.6; }
+.nex-values li { padding: 8px 0 8px 4px; }
+.nex-values li::marker, .nex-values strong { color: #123365; font-weight: 700; }
+header .client { white-space: nowrap; }
